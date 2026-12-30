@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://alflssha4.github.io/tax-calc-2027/sitemap.xml
